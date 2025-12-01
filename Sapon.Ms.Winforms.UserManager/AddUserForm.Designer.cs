@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            textUserName = new TextBox();
+            txtUsername = new TextBox();
             txtFullName = new TextBox();
-            textPassword = new TextBox();
+            txtPassword = new TextBox();
             label1 = new Label();
             label2 = new Label();
             label3 = new Label();
@@ -39,14 +39,14 @@
             label5 = new Label();
             SuspendLayout();
             // 
-            // textUserName
+            // txtUsername
             // 
-            textUserName.BackColor = Color.WhiteSmoke;
-            textUserName.Location = new Point(182, 126);
-            textUserName.Multiline = true;
-            textUserName.Name = "textUserName";
-            textUserName.Size = new Size(188, 23);
-            textUserName.TabIndex = 0;
+            txtUsername.BackColor = Color.WhiteSmoke;
+            txtUsername.Location = new Point(182, 126);
+            txtUsername.Multiline = true;
+            txtUsername.Name = "txtUsername";
+            txtUsername.Size = new Size(188, 23);
+            txtUsername.TabIndex = 0;
             // 
             // txtFullName
             // 
@@ -55,13 +55,13 @@
             txtFullName.Size = new Size(188, 23);
             txtFullName.TabIndex = 1;
             // 
-            // textPassword
+            // txtPassword
             // 
-            textPassword.Location = new Point(182, 184);
-            textPassword.Name = "textPassword";
-            textPassword.PasswordChar = '*';
-            textPassword.Size = new Size(188, 23);
-            textPassword.TabIndex = 2;
+            txtPassword.Location = new Point(182, 184);
+            txtPassword.Name = "txtPassword";
+            txtPassword.PasswordChar = '*';
+            txtPassword.Size = new Size(188, 23);
+            txtPassword.TabIndex = 2;
             // 
             // label1
             // 
@@ -129,9 +129,9 @@
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(label1);
-            Controls.Add(textPassword);
+            Controls.Add(txtPassword);
             Controls.Add(txtFullName);
-            Controls.Add(textUserName);
+            Controls.Add(txtUsername);
             Name = "AddUserForm";
             Text = "Form1";
             ResumeLayout(false);
@@ -140,9 +140,9 @@
 
         #endregion
 
-        private TextBox textUserName;
+        private TextBox txtUsername;
         private TextBox txtFullName;
-        private TextBox textPassword;
+        private TextBox txtPassword;
         private Label label1;
         private Label label2;
         private Label label3;
